@@ -24,7 +24,7 @@ Desktop GUI       ──►  Same database, same encryption
 
 **Option 1 — Installer (recommended)**
 
-Run `dist/PasswordManager_Setup.exe`.
+Run `dist/PasswordManager_Setup.exe`.    [Download Installer](https://github.com/joshua-pechan/Password-Manager/releases/download/v1.1.3/PasswordManager_Setup.exe)
 
 **First run — Install wizard**
 
